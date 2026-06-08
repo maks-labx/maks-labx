@@ -1,16 +1,26 @@
-## Hi there 👋
+# Maksim
 
-<!--
-**maks-labx/maks-labx** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Python Backend Developer focused on Django, DRF, PostgreSQL and Docker.
 
-Here are some ideas to get you started:
+I build backend projects with Python, Django and PostgreSQL, with a focus on REST APIs, authentication, permissions, database models and deployment.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Tech Stack
+
+Python · Django · Django REST Framework · PostgreSQL · SQL · Docker · Docker Compose · Git · GitHub · Gunicorn · NGINX
+
+## Featured Projects
+
+### DevJournal
+Django web application for publishing developer articles and project notes.
+
+Tech: Python, Django, PostgreSQL, Docker, Gunicorn, NGINX
+
+Live Demo: https://www.devjournalblog.com/ 
+Repository: https://github.com/maks-labx/devjournal.git
+
+### StoreCheck API
+DRF backend API for store inspections, defects, checklists and repair work orders.
+
+Tech: Python, Django REST Framework, PostgreSQL, Docker
+
+Repository: https://github.com/maks-labx/storecheck-api.git
