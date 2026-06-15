@@ -19,7 +19,7 @@ Live Demo: https://www.devjournalblog.com/
 Repository: https://github.com/maks-labx/devjournal.git
 
 ### StoreCheck API
-DRF backend API for store inspections, defects, checklists and repair work orders.
+Django REST API for store inspections and maintenance ticket tracking.
 
 Tech: Python, Django REST Framework, PostgreSQL, Docker
 
